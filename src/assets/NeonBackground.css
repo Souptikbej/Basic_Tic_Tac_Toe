@@ -1,0 +1,9 @@
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #ff00cc55, transparent 40%),
+    radial-gradient(circle at 80% 30%, #00ffff55, transparent 40%),
+    radial-gradient(circle at 50% 80%, #00ff8855, transparent 40%);
+  z-index: -1;
+}
