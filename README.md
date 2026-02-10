@@ -1,16 +1,31 @@
-# React + Vite
+⚡ Project Launch: NEON TAC TOE ⚡  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I built a retro-futuristic Tic Tac Toe game using modern frontend tools to explore animation, responsiveness, and interactive UI design.
 
-Currently, two official plugins are available:
+This project is not just about gameplay — it focuses on:
+✅ Clean component-based architecture  
+✅ Responsive UI using clamp() and aspect-ratio  
+✅ Smooth animations with Framer Motion  
+✅ AI mode + Local multiplayer  
+✅ Sound effects with mute toggle  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠 Tech Stack:
+React.js  
+Tailwind CSS  
+Framer Motion  
+Lucide Icons  
 
-## React Compiler
+🎮 Features:
+• PVE (vs Bot) & PVP (Local) modes  
+• Neon 3D perspective background  
+• Visual highlight for winning combinations  
+• Audio feedback for actions  
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+🔗 GitHub Repo: [(add your link here)](https://github.com/Souptikbej/Basic_Tic_Tac_Toe/)
 
-## Expanding the ESLint configuration
+This project helped me practice:
+UI engineering, state management, and interactive UX design.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Feedback is welcome 🙌  
+
+#ReactJS #FrontendDevelopment #TailwindCSS #FramerMotion #WebDevelopment #PortfolioProject
