@@ -25,6 +25,12 @@ Lucide Icons
 
 This project helped me practice:
 UI engineering, state management, and interactive UX design.
+[![React](https://img.shields.io/badge/React-18-blue?logo=react)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.x-38B2AC?logo=tailwindcss)](https://tailwindcss.com/)
+[![Framer Motion](https://img.shields.io/badge/FramerMotion-Animation-black?logo=framer)](https://www.framer.com/motion/)
+[![Vite](https://img.shields.io/badge/Vite-BuildTool-646CFF?logo=vite)](https://vitejs.dev/)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 
 Feedback is welcome 🙌  
 
